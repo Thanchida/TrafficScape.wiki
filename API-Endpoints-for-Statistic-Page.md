@@ -1,4 +1,4 @@
-### 📌 `GET /api/statistic/correlation`
+### `GET /api/statistic/correlation`
 
 **Description**  
 Returns the correlation matrix between weather parameters.
@@ -31,7 +31,7 @@ class WeatherSchema(Schema):
      },
 ]
 ```
-### 📌 `GET /api/statistic/correlation`
+### `GET /api/statistic/correlation`
 **Description**: Returns the correlation matrix of weather.
 
 **Response Schema**: 
@@ -61,7 +61,7 @@ class WeatherSchema(Schema):
  ]
  ```
 
-### 📌 `GET /api/statistic/weather_data`
+### `GET /api/statistic/weather_data`
 **Description**: Returns the weather data.
 
 **Response Schema**: 
@@ -86,7 +86,7 @@ class WeatherSchema(Schema):
  ]
 ```
 
-### 📌 `GET /api/statistic/descriptive`
+### `GET /api/statistic/descriptive`
 **Description**: Returns descriptive of the weather data.
 
 **Response Schema**: 
