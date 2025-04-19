@@ -1,4 +1,4 @@
-### 📌 `GET /api/overview/pm25_speed/`
+### `GET /api/overview/pm25_speed/`
 **Description**: Returns the relationship between PM2.5 levels and current traffic speed.
 
 **Response Schema**: 
@@ -21,7 +21,7 @@ class PMSpeedSchema(Schema):
      }
  ]
 ```
-### 📌 `GET /api/overview/pm_time/`
+### `GET /api/overview/pm_time/`
 **Description**: Returns the relationship between PM2.5 levels and current traffic travel time.
 
 **Response Schema**: 
@@ -44,7 +44,7 @@ class PMSpeedSchema(Schema):
      }
  ]
 ```
-### 📌 `GET /api/overview/light_speed/`
+### `GET /api/overview/light_speed/`
 **Description**: Returns the relationship between light levels and current traffic speed.
 
 **Response Schema**: 
@@ -67,7 +67,7 @@ class LightSpeedSchema(Schema):
      }
 ]
 ```
-### 📌 `GET /api/overview/correlation/`
+### `GET /api/overview/correlation/`
 **Description**: Returns the correlation matrix of weather and traffic flow data.
 
 **Response Schema**: 
