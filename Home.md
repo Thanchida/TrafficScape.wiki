@@ -11,7 +11,7 @@
 - **Usage:** Helps in examining how varying weather conditions influence real-time traffic patterns.
 
 ## 3. Developed APIs
-
+Base URL for API: `http://localhost:8000`
 - [[API Endpoints for Overview Page]]
 - [[API Endpoints for Statistic Page]]
 - [[API Endpoints for Prediction Page]]
