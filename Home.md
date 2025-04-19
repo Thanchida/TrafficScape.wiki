@@ -10,7 +10,9 @@
 
 ## 3. Developed APIs
 
-- `/api/prediction/weather`
+- [[API Endpoints for Overview Page]]
+- [[API Endpoints for Statistic Page]]
+- [[API Endpoints for Prediction Page]]
 
 
 ## 4. Data Visualization
