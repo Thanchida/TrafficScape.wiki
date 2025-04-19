@@ -9,76 +9,8 @@
 - **Usage:** Helps in examining how varying weather conditions influence real-time traffic patterns.
 
 ## 3. Developed APIs
-### **API Endpoints**
-- `/api/overview/pm25_speed/`
-> **Description**: Returns the relationship between PM2.5 levels and current traffic speed.
-
-> **Response Schema**: 
-> ```
-> class PMSpeedSchema(Schema):
->     pm2_5: float
->     current_speed: float
-> ```
-
-> **Example Response**:
-> ```
-> [
->     {
->         "pm2_5": 32.5,
->         "current_speed": 45.2
->     },
->     {
->         "pm2_5": 40.1,
->         "current_speed": 39.8
->     }
-> ]
-> ```
-- `/api/overview/pm_time/`
-> **Description**: Returns the relationship between PM2.5 levels and current traffic travel time.
-
-> **Response Schema**: 
-> ```
-> class PMTimeSchema(Schema):
->     pm2_5: float
->     current_travel_time: float
-> ```
-
-> **Example Response**:
-> ```[
->     {
->         "pm2_5": 32.5,
->         "current_travel_time": 45.2
->     },
->     {
->         "pm2_5": 40.1,
->         "current_travel_time": 39.8
->     }
-> ]
-> ```
-- `/api/overview/light_speed/`
-> **Description**: Returns the relationship between light levels and current traffic speed.
-
-> **Response Schema**: 
-> ```
-> class LightSpeedSchema(Schema):
->     light: float
->     current_speed: float
-> ```
-
-> **Example Response**:
-> ```[
->     {
->         "light": 660,
->         "current_speed": 45.2
->     },
->     {
->         "light": 820,
->         "current_speed": 39.8
->     }
-> ]
-> ```
-- `/api/overview/correlation/`
-> **Description**: Returns the relationship between PM2.5 levels and current traffic speed.
+- `/api/statistic/correlation`
+> **Description**: Returns the correlation matrix of weather.
 
 > **Response Schema**: 
 > ```
@@ -87,34 +19,52 @@
 >     temperature: float
 >     humidity: float
 >     pm2_5: float
->     current_speed: float
->     current_travel_time: float
 > ```
 
+
+- `/api/statistic/weather_data`
+> **Description**: Returns the weather data.
+
+> **Response Schema**: 
+> ```
 > **Example Response**:
-> ```[
+> ```
+> [
 >     {
 >     "light": {
 >       "light": 1,
->       "temperature": -0.014,
->       "humidity": -0.279,
->       "pm2_5": 0.156,
->       "current_speed": -0.28,
->       "current_travel_time": 0.091
+>       "temperature": -0.01,
+>       "humidity": -0.283,
+>       "pm2_5": 0.158
 >     },
 >     "temperature": {
->       "light": -0.014,
+>       "light": -0.01,
 >       "temperature": 1,
->       "humidity": -0.407,
->       "pm2_5": 0.095,
->       "current_speed": -0.048,
->       "current_travel_time": 0.062
+>       "humidity": -0.402,
+>       "pm2_5": 0.112
 >     },
 > ]
 > ```
-- `/api/statistic/correlation`
-- `/api/statistic/weather_data`
+> class WeatherSchema(Schema):
+>     light: float
+>     temperature: float
+>     humidity: float
+>     pm2_5: float
+> ```
+
+> **Example Response**:
+> ```
+> [
+>     {
+>       "light": 2050.44,
+>       "temperature": 33,
+>       "humidity": 59,
+>       "pm2_5": 52
+>     },
+> ]
+> ```
 - `/api/statistic/descriptive`
+
 - `/api/statistic/correlation`
 - `/api/prediction/weather`
 
