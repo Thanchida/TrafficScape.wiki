@@ -1,4 +1,4 @@
-### 📌 `POST /api/statistic/correlation`
+### `POST /api/statistic/correlation`
 
 **Description**  
 Returns the traffic flow prediction from weather data.
