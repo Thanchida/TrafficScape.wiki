@@ -1,4 +1,4 @@
-# Data Acquisition Summary🚗🌤️
+# Data Acquisition Summary
 
 ## 1. Primary Data Source
 - **Source:** IoT sensors — KY-015 (Temperature & Humidity), KY-018 (Light Intensity), and PMS7003 (Dust/PM2.5)
