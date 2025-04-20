@@ -1,5 +1,5 @@
 ### `GET /api/overview/pm25_speed/`
-**Description**: Returns the relationship between PM2.5 levels and current traffic speed.
+**Description**: Returns the PM2.5 and current traffic speed data.
 
 **Response Schema**: 
 ```python
@@ -22,7 +22,7 @@ class PMSpeedSchema(Schema):
  ]
 ```
 ### `GET /api/overview/pm_time/`
-**Description**: Returns the relationship between PM2.5 levels and current traffic travel time.
+**Description**: Returns the PM2.5 and current traffic travel time data.
 
 **Response Schema**: 
 ```python
@@ -45,7 +45,7 @@ class PMSpeedSchema(Schema):
  ]
 ```
 ### `GET /api/overview/light_speed/`
-**Description**: Returns the relationship between light levels and current traffic speed.
+**Description**: Returns the light intensity and current traffic speed data.
 
 **Response Schema**: 
 ```python
