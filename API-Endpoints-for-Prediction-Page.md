@@ -3,7 +3,7 @@
 **Description**  
 Returns the traffic flow prediction from weather data.
 
-**Response Schema**  
+**Response Input Schema**  
 ```python
 class WeatherInputSchema(Schema):
     pm2_5: str
