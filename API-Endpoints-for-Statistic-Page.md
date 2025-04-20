@@ -1,14 +1,6 @@
 ### `GET /api/statistic/correlation`
 **Description**: Returns the correlation matrix of weather.
 
-**Response Schema**: 
-```python
-class WeatherSchema(Schema):
-     light: float
-     temperature: float
-     humidity: float
-     pm2_5: float
-```
 **Example Response**:
 ```
  [
