@@ -1,7 +1,7 @@
 ### `POST /api/statistic/correlation`
 
 **Description**  
-Returns the traffic flow prediction from weather data.
+Returns traffic flow predictions based on user-provided weather data.
 
 **Response Input Schema**  
 ```python
