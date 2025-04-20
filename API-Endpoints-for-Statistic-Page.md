@@ -1,37 +1,4 @@
 ### `GET /api/statistic/correlation`
-
-**Description**  
-Returns the correlation matrix between weather parameters.
-
-**Response Schema**  
-_Nested correlation values for each weather feature._
-
-```python
-class WeatherSchema(Schema):
-    light: float
-    temperature: float
-    humidity: float
-    pm2_5: float
-```
-**Example Response**
-```
-[
-  {
-    "light": {
-       "light": 1,
-       "temperature": -0.01,
-       "humidity": -0.283,
-       "pm2_5": 0.158
-     },
-     "temperature": {
-       "light": -0.01,
-       "temperature": 1,
-       "humidity": -0.402,
-       "pm2_5": 0.112
-     },
-]
-```
-### `GET /api/statistic/correlation`
 **Description**: Returns the correlation matrix of weather.
 
 **Response Schema**: 
