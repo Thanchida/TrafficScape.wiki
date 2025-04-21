@@ -1,9 +1,9 @@
-### `POST /api/statistic/correlation`
+### `POST /api/prediction/weather`
 
 **Description**  
 Returns traffic flow predictions based on user-provided weather data.
 
-**Response Input Schema**  
+**Request Input Schema**  
 ```python
 class WeatherInputSchema(Schema):
     pm2_5: str
